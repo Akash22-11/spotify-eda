@@ -15,7 +15,6 @@ For a concise overview of the findings, business implications, and recommended n
 - **Song length and key don't matter** — duration (`r = -0.02`), musical key (`r = 0.00`), and mode (`r = -0.02`) have virtually zero linear relationship with popularity.
 
 ---
-
 ## Repository layout
 
 ```
