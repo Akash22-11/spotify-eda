@@ -80,7 +80,6 @@ For a concise overview of the findings, business implications, and recommended n
 
 ---
 ## Reproducing the analysis
-
 ### Setup
 
 **Requirements**
