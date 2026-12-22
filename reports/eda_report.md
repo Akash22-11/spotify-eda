@@ -102,6 +102,7 @@ This EDA examines **89,740 Spotify tracks** across **113 balanced genres** to un
 
 ---
 
+
 ## 4. Multivariate Analysis Summary
 
 ### 4.1 Correlation Matrix Highlights
@@ -116,6 +117,7 @@ This EDA examines **89,740 Spotify tracks** across **113 balanced genres** to un
 | Instrumentalness ↔ Loudness | **-0.44** | Instrumental = quieter masters |
 
 **Implication**: Loudness and Energy are redundant predictors. Use one.
+
 
 ### 4.2 Pairplot Insights (Popularity, Danceability, Energy, Valence, Loudness)
 
