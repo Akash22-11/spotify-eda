@@ -641,8 +641,8 @@ eda_report += f"""
 ## 5. Temporal Trends
 
 ### Yearly Popularity
-- 1970s1990s: Very few tracks (n < 500), volatile means
-- 2000s: Mean ~1516
+- 1970s–1990s: Very few tracks (n < 500), volatile means
+- 2000s: Mean ~15.6
 - 2010s: Peak around 2012 (mean ~19.5), then decline
 - 2020s: 2020 spike (mean 21.1), sharp drop to 9.8 in 2024
 
@@ -721,8 +721,8 @@ This analysis of 62,317 Spotify tracks reveals that **audio features alone are p
 
 ### 3. Loudness War Confirmed
 **Evidence**: Spearman rho = {rho_year:.3f} (p = {p_year:.2e}) between year and mean loudness.
-**Impact**: Mastering louder has been a sustained industry trend. However, correlation with popularity is near-zero (rho = +0.014), so louder != more popular.
-**Recommendation**: Don't push loudness for popularity gains; it's a production norm, not a success driver.
+**Impact**: Mastering louder has been a sustained industry trend. However, correlation with popularity is weak (rho = +0.204), so loudness alone doesn't drive hits.
+**Recommendation**: Don't push loudness for popularity gains; it's a production norm, not a hit driver.
 
 ### 4. Popularity Is Zero-Inflated
 **Evidence**: 28% of tracks have popularity = 0 (median = 7).
@@ -748,7 +748,7 @@ This analysis of 62,317 Spotify tracks reveals that **audio features alone are p
 3. **Deprioritize audio-feature targeting**  -  energy/danceability/valence thresholds don't predict hits.
 
 ### Artists / Labels
-1. **Don't master louder for popularity**  -  loudness correlates rho = +0.014 with popularity (zero practical effect).
+1. **Don't master louder for popularity**  -  loudness correlates rho = +0.204 with popularity (weak, not causal).
 2. **Language choice matters**  -  Korean releases have structural streaming advantage.
 3. **Avoid chasing "high energy + high danceability"**  -  weakest predictor among audio features.
 
@@ -762,7 +762,7 @@ This analysis of 62,317 Spotify tracks reveals that **audio features alone are p
 ## Limitations
 
 - **Popularity is a snapshot** (current at collection), not cumulative streams or historical measure
-- **Sampling skew**: 38% of tracks from 20202024; pre-2005 trends based on < 1000 tracks total
+- **Sampling skew**: 38% of tracks from 2020-2024; pre-2005 trends based on < 1000 tracks total
 - **"Unknown" language**: 21% of catalog  -  biases language comparisons
 - **No genre, no explicit flag, no stream counts**  -  limits segmentation depth
 - **Correlation != causation**  -  popularity driven by marketing, playlists, artist brand, not audio features
@@ -792,9 +792,9 @@ exec_summary = f"""# Executive Summary  -  Spotify Music EDA v2
 **What we found**:
 - **Audio features barely predict popularity**  -  max Spearman |rho| = {max_rho:.3f} ({max_feat}). All 10 features show |rho| < 0.25.
 - **Language is the strongest signal**  -  Korean tracks average **27.5** popularity vs English **14.8** (85% lift).
-- **Loudness war is real**  -  significant increasing trend in loudness over 50 years (rho = {rho_year:.3f}), but it doesn't drive popularity (rho = +0.014).
+- **Loudness war is real**  -  significant increasing trend in loudness over 50 years (rho = {rho_year:.3f}), but it doesn't drive popularity (rho = +0.204).
 - **Popularity is zero-inflated**  -  28% of tracks score 0; median is only 7.
-- **Recent tracks aren't shorter**  -  no significant duration difference between 2020+ and older tracks.
+- **Recent tracks are shorter**  -  2020+ tracks are 3.5 min median vs 4.3 min for older tracks (medium effect r=0.32).
 
 **What it means**:
 - Chasing "high energy + high danceability" for hits is not data-supported.

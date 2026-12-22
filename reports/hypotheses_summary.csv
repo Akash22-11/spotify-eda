@@ -1,0 +1,7 @@
+hypothesis,test,statistic,p_value,effect_size,decision,meaning
+Loudness and energy are strongly positively correlated,Spearman correlation,rho = 0.774,0.00e+00,rho = 0.774,Reject H0,Strong positive correlation between loudness and energy
+Audio features individually explain little of popularity,Spearman correlation (max |rho| across features),max |rho| = 0.204 (loudness),N/A,max |rho| = 0.204,Supports hypothesis,Strongest predictor is loudness with |rho|=0.204; all features weakly correlated
+Popularity differs across languages,Kruskal-Wallis H test,H = 3420.2,0.00e+00,eta2 ~ 0.0550,Reject H0,Significant popularity differences between languages
+Major vs minor mode tracks differ in popularity,Mann-Whitney U test,U = 457156714,4.97e-08,r = 0.025,Reject H0,"Major mode mean: 15.1, Minor mode mean: 15.7"
+Average loudness has increased over time,Spearman correlation (year vs mean loudness),rho = 0.514,7.02e-05,rho = 0.514,Reject H0,Loudness war confirmed
+Recent tracks (2020+) are shorter than older tracks,Mann-Whitney U test,U = 311346230,0.00e+00,r = 0.319,Reject H0,"Recent median: 3.5 min, Older median: 4.3 min"

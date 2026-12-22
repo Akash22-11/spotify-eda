@@ -74,7 +74,7 @@ For a concise overview of the findings, business implications, and recommended n
 | Metric | Value |
 |---|---|
 | **Raw tracks** | 62,317 |
-| **Cleaned tracks** | 62,239 (after removing 78 duplicate track_ids, keeping highest popularity) |
+| **Cleaned tracks** | 62,239 (after removing 156 duplicate track_ids, keeping highest popularity) |
 | **Columns** | 22 (track_id, track_name, artist_name, year, popularity, artwork_url, album_name, 13 audio features, track_url, language) |
 | **Year range** | 1971 – 2024 |
 | **Languages** | 7 (English, Korean, Hindi, Tamil, Unknown, Telugu, Malayalam) |
