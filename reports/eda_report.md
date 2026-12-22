@@ -208,6 +208,7 @@ Cannot perform:
 
 All plots are saved to `visuals/` at 300 DPI and are also referenced by the interactive dashboard in `dashboard/`.
 
+
 | File | Description | Section |
 |------|-------------|---------|
 | [01_popularity_distribution.png](visuals/01_popularity_distribution.png) | Hist + KDE + Box | Univariate |
