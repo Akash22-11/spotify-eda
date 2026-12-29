@@ -152,21 +152,6 @@ flowchart LR
 | 4 | _e.g. Genres differ strongly in energy and tempo_ | _top and bottom genres with values_ |
 | 5 | _e.g. A large share of tracks have very low popularity_ | _share of tracks under a threshold_ |
 
----
-
-## 📊 Visualizations
-
-<!-- TODO: replace the paths with your real image files, then remove this comment. -->
-
-| Distribution of popularity | Correlation heatmap |
-|---|---|
-| ![Popularity](figures/popularity_distribution.png) | ![Correlation](figures/correlation_heatmap.png) |
-
-| Audio features by genre | Feature vs popularity |
-|---|---|
-| ![Genres](figures/genre_profile.png) | ![Popularity vs features](figures/popularity_vs_features.png) |
-
----
 
 ## ⚠️ Limitations
 
