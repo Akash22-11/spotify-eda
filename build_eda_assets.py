@@ -262,7 +262,7 @@ bivar_labels = {
 
 for i, col in enumerate(bivar_cols):
     ax = axes[i]
-    # Scatter with alpha
+    
     ax.scatter(sample_df[col], sample_df['popularity'],
                alpha=0.12, s=12, color=ACCENT_BLUE, edgecolors='none', rasterized=True)
     # Regression line
