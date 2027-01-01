@@ -42,7 +42,6 @@ SEQ_PALETTE = ['#cde2fb', '#b7d3f6', '#9ec5f4', '#86b6ef', '#6da7ec',
 DIV_PALETTE = ['#2a78d6', '#6da7ec', '#b7d3f6', '#f0efec', '#f7f7f7',
                '#fde0ef', '#f4a582', '#e34948', '#b2182B']
 
-# Plot styling constants
 TITLE_SIZE = 16
 SUBTITLE_SIZE = 12
 AXIS_LABEL_SIZE = 11
