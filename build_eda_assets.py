@@ -175,8 +175,7 @@ plt.close()
 # ─── 2. Top Genres Count ───
 top_genres = df_clean['track_genre'].value_counts().head(20)
 fig, ax = plt.subplots(figsize=(12, 7), constrained_layout=True)
-# Ranked bars: one hue, top three highlighted, the rest a neutral gray.
-# Bar length already encodes the value, so color adds only identity.
+            
 genre_colors = [ACCENT_ORANGE if i < 3 else '#b0b0aa' for i in range(len(top_genres))]
 bars = sns.barplot(x=top_genres.values, y=top_genres.index, hue=top_genres.index,
                    palette=genre_colors, ax=ax, legend=False, edgecolor=WHITE, linewidth=0.5)
