@@ -115,7 +115,6 @@ df_clean['duration_min'] = df_clean['duration_ms'] / 60000.0
 
 print(f"Cleaned Shape: {df_clean.shape}")
 
-# Helper function for consistent annotations
 def add_annotation(ax, text, xy=(0.98, 0.95), fontsize=ANNOTATION_SIZE, color=NEUTRAL_DARK,
                    ha='right', va='top', **kwargs):
     """Add a text annotation to an axis."""
